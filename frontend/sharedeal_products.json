@@ -1,7 +1,7 @@
 {
   "store": "ShareDeal",
   "api_base": "https://sharedealnow.com/api/v1",
-  "captured_at": "2026-12-04",
+  "captured_at": "2026-12-07",
   "categories": [
     {
       "id": 17,
@@ -940,6 +940,13 @@
           "offer": 145.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 150.0,
+          "offer": 145.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -1731,6 +1738,13 @@
           "offer": 370.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 380.0,
+          "offer": 370.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -2448,6 +2462,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 15.0,
+          "offer": 14.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 15.0,
           "offer": 14.0,
           "group": null,
@@ -3243,6 +3264,13 @@
           "offer": 180.0,
           "group": 165.0,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 180.0,
+          "offer": 180.0,
+          "group": 165.0,
+          "stock": 1002.0
         }
       ]
     },
@@ -4030,6 +4058,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 100.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 1200.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 100.0,
           "offer": 95.0,
           "group": null,
@@ -4825,6 +4860,13 @@
           "offer": 50.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 50.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -5612,6 +5654,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 48.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 48.0,
           "group": null,
@@ -6407,6 +6456,13 @@
           "offer": 48.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 48.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -7194,6 +7250,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 350.0,
+          "offer": 342.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 350.0,
           "offer": 342.0,
           "group": null,
@@ -7989,6 +8052,13 @@
           "offer": 19.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 20.0,
+          "offer": 19.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -8776,6 +8846,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 20.0,
+          "offer": 19.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 20.0,
           "offer": 19.0,
           "group": null,
@@ -9571,6 +9648,13 @@
           "offer": 19.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 20.0,
+          "offer": 19.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -10358,6 +10442,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 25.0,
+          "offer": 23.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 25.0,
           "offer": 23.0,
           "group": null,
@@ -11153,6 +11244,13 @@
           "offer": 165.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 170.0,
+          "offer": 165.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -11940,6 +12038,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 45.0,
+          "offer": 43.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 45.0,
           "offer": 43.0,
           "group": null,
@@ -12735,6 +12840,13 @@
           "offer": 45.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -13526,6 +13638,13 @@
           "offer": 40.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 45.0,
+          "offer": 40.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -14313,6 +14432,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 1003.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 45.0,
           "group": null,
@@ -15661,6 +15787,13 @@
           "offer": 19.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 20.0,
+          "offer": 19.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -16448,6 +16581,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 115.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 115.0,
           "offer": 95.0,
           "group": null,
@@ -17243,6 +17383,13 @@
           "offer": 81.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 85.0,
+          "offer": 81.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -18030,6 +18177,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 95.0,
+          "offer": 85.0,
+          "group": null,
+          "stock": 1010.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 95.0,
           "offer": 85.0,
           "group": null,
@@ -18825,6 +18979,13 @@
           "offer": 95.0,
           "group": null,
           "stock": 1051.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 104.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 1051.0
         }
       ]
     },
@@ -19616,6 +19777,13 @@
           "offer": 34.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 38.0,
+          "offer": 34.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -20403,6 +20571,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 65.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 65.0,
           "group": null,
@@ -21520,6 +21695,13 @@
           "offer": 45.0,
           "group": null,
           "stock": 1234.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 55.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 1219.0
         }
       ]
     },
@@ -22307,6 +22489,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 160.0,
+          "offer": 150.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 160.0,
           "offer": 150.0,
           "group": null,
@@ -23102,6 +23291,13 @@
           "offer": 125.0,
           "group": 120.0,
           "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 125.0,
+          "group": 120.0,
+          "stock": 1005.0
         }
       ]
     },
@@ -23893,6 +24089,13 @@
           "offer": 60.0,
           "group": 47.0,
           "stock": 1020.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 70.0,
+          "offer": 60.0,
+          "group": 47.0,
+          "stock": 1024.0
         }
       ]
     },
@@ -24624,6 +24827,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 140.0,
+          "offer": 135.0,
+          "group": 125.0,
+          "stock": 1123.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 140.0,
           "offer": 135.0,
           "group": 125.0,
@@ -25419,6 +25629,13 @@
           "offer": 22.0,
           "group": null,
           "stock": 1672.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 35.0,
+          "offer": 22.0,
+          "group": null,
+          "stock": 1719.0
         }
       ]
     },
@@ -26777,6 +26994,13 @@
           "offer": 399.0,
           "group": 369.0,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 400.0,
+          "offer": 399.0,
+          "group": 369.0,
+          "stock": 1001.0
         }
       ]
     },
@@ -28114,6 +28338,13 @@
           "offer": 850.0,
           "group": 770.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 900.0,
+          "offer": 850.0,
+          "group": 770.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -28905,6 +29136,13 @@
           "offer": 125.0,
           "group": 99.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 125.0,
+          "group": 99.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -29692,6 +29930,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 260.0,
+          "offer": 250.0,
+          "group": 220.0,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 260.0,
           "offer": 250.0,
           "group": 220.0,
@@ -30529,6 +30774,13 @@
           "offer": 350.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 780.0,
+          "offer": 350.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -31316,6 +31568,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 140.0,
+          "offer": 120.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 140.0,
           "offer": 120.0,
           "group": null,
@@ -32233,6 +32492,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 720.0,
+          "offer": 710.0,
+          "group": 690.0,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 720.0,
           "offer": 710.0,
           "group": 690.0,
@@ -33164,6 +33430,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 110.0,
+          "offer": 105.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 110.0,
           "offer": 105.0,
           "group": null,
@@ -34302,6 +34575,13 @@
           "offer": 120.0,
           "group": null,
           "stock": 1030.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 120.0,
+          "group": null,
+          "stock": 1030.0
         }
       ]
     },
@@ -35089,6 +35369,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 420.0,
+          "offer": 420.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 420.0,
           "offer": 420.0,
           "group": null,
@@ -35884,6 +36171,13 @@
           "offer": 140.0,
           "group": null,
           "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 140.0,
+          "offer": 140.0,
+          "group": null,
+          "stock": 1004.0
         }
       ]
     },
@@ -36675,6 +36969,13 @@
           "offer": 125.0,
           "group": 115.0,
           "stock": 1003.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 125.0,
+          "group": 115.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -37466,6 +37767,13 @@
           "offer": 320.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 320.0,
+          "offer": 320.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -38246,6 +38554,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 260.0,
+          "offer": 255.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 260.0,
           "offer": 255.0,
           "group": null,
@@ -39034,6 +39349,13 @@
           "offer": 60.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 70.0,
+          "offer": 60.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -39814,6 +40136,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 80.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 80.0,
           "offer": 75.0,
           "group": null,
@@ -40602,6 +40931,13 @@
           "offer": 945.0,
           "group": null,
           "stock": 1025.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 950.0,
+          "offer": 945.0,
+          "group": null,
+          "stock": 1025.0
         }
       ]
     },
@@ -41382,6 +41718,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 75.0,
           "group": null,
@@ -42170,6 +42513,13 @@
           "offer": 10.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10.0,
+          "offer": 10.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -42940,6 +43290,13 @@
           "offer": 5.0,
           "group": null,
           "stock": 1100.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5.0,
+          "offer": 5.0,
+          "group": null,
+          "stock": 1050.0
         }
       ]
     },
@@ -43720,6 +44077,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 95.0,
+          "offer": 90.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 95.0,
           "offer": 90.0,
           "group": null,
@@ -44508,6 +44872,13 @@
           "offer": 375.0,
           "group": null,
           "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 380.0,
+          "offer": 375.0,
+          "group": null,
+          "stock": 1004.0
         }
       ]
     },
@@ -45288,6 +45659,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 620.0,
+          "offer": 615.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 620.0,
           "offer": 615.0,
           "group": null,
@@ -46076,6 +46454,13 @@
           "offer": 225.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 240.0,
+          "offer": 225.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -46860,6 +47245,13 @@
           "offer": 150.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 160.0,
+          "offer": 150.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -47640,6 +48032,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 235.0,
+          "offer": 230.0,
+          "group": null,
+          "stock": 1023.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 235.0,
           "offer": 230.0,
           "group": null,
@@ -48778,6 +49177,13 @@
           "offer": 230.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 250.0,
+          "offer": 230.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -49562,6 +49968,13 @@
           "offer": 350.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 355.0,
+          "offer": 350.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -50342,6 +50755,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1405.0,
+          "offer": 1390.0,
+          "group": null,
+          "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1405.0,
           "offer": 1390.0,
           "group": null,
@@ -51130,6 +51550,13 @@
           "offer": 100.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 105.0,
+          "offer": 100.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -51910,6 +52337,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 72.0,
+          "group": null,
+          "stock": 1006.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 72.0,
           "group": null,
@@ -52698,6 +53132,13 @@
           "offer": 465.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 475.0,
+          "offer": 465.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -53478,6 +53919,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1310.0,
+          "offer": 1250.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1310.0,
           "offer": 1250.0,
           "group": null,
@@ -54266,6 +54714,13 @@
           "offer": 370.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 380.0,
+          "offer": 370.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -55050,6 +55505,13 @@
           "offer": 180.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 190.0,
+          "offer": 180.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -55830,6 +56292,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 220.0,
+          "offer": 205.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 220.0,
           "offer": 205.0,
           "group": null,
@@ -56968,6 +57437,13 @@
           "offer": 235.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 245.0,
+          "offer": 235.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -57748,6 +58224,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 300.0,
+          "offer": 245.0,
+          "group": null,
+          "stock": 1009.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 300.0,
           "offer": 245.0,
           "group": null,
@@ -58669,6 +59152,13 @@
           "offer": 50.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 50.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -59449,6 +59939,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 340.0,
+          "offer": 335.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 340.0,
           "offer": 335.0,
           "group": null,
@@ -60237,6 +60734,13 @@
           "offer": 20.0,
           "group": null,
           "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 25.0,
+          "offer": 20.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -61259,6 +61763,13 @@
           "offer": 609.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 780.0,
+          "offer": 609.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -62039,6 +62550,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 70.0,
+          "offer": 67.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 70.0,
           "offer": 67.0,
           "group": null,
@@ -62827,6 +63345,13 @@
           "offer": 77.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 80.0,
+          "offer": 77.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -63607,6 +64132,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 120.0,
+          "offer": 105.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 120.0,
           "offer": 105.0,
           "group": null,
@@ -64773,6 +65305,13 @@
           "offer": 470.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 480.0,
+          "offer": 470.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -65557,6 +66096,13 @@
           "offer": 760.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 770.0,
+          "offer": 760.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -66337,6 +66883,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 120.0,
+          "offer": 98.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 120.0,
           "offer": 98.0,
           "group": null,
@@ -67951,6 +68504,13 @@
           "offer": 249.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 300.0,
+          "offer": 249.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -68623,6 +69183,13 @@
           "offer": 203.0,
           "group": 200.0,
           "stock": 1052.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 204.0,
+          "offer": 203.0,
+          "group": 200.0,
+          "stock": 1033.0
         }
       ]
     },
@@ -69953,6 +70520,13 @@
           "offer": 190.0,
           "group": null,
           "stock": 1070.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 195.0,
+          "offer": 190.0,
+          "group": null,
+          "stock": 1070.0
         }
       ]
     },
@@ -70779,6 +71353,13 @@
           "offer": 295.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 330.0,
+          "offer": 295.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -71559,6 +72140,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 100.0,
+          "offer": 90.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 100.0,
           "offer": 90.0,
           "group": null,
@@ -72347,6 +72935,13 @@
           "offer": 60.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 65.0,
+          "offer": 60.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -73127,6 +73722,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 105.0,
+          "offer": 103.0,
+          "group": null,
+          "stock": 1187.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 105.0,
           "offer": 103.0,
           "group": null,
@@ -73915,6 +74517,13 @@
           "offer": 48.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 48.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -74699,6 +75308,13 @@
           "offer": 480.0,
           "group": null,
           "stock": 1072.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 490.0,
+          "offer": 480.0,
+          "group": null,
+          "stock": 1072.0
         }
       ]
     },
@@ -75479,6 +76095,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 240.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 240.0,
           "offer": 220.0,
           "group": null,
@@ -76442,6 +77065,13 @@
           "offer": 58.0,
           "group": null,
           "stock": 1011.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 58.0,
+          "group": null,
+          "stock": 1011.0
         }
       ]
     },
@@ -77222,6 +77852,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 480.0,
+          "offer": 460.0,
+          "group": null,
+          "stock": 1033.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 480.0,
           "offer": 460.0,
           "group": null,
@@ -78010,6 +78647,13 @@
           "offer": 930.0,
           "group": null,
           "stock": 1012.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 950.0,
+          "offer": 930.0,
+          "group": null,
+          "stock": 1012.0
         }
       ]
     },
@@ -78790,6 +79434,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 155.0,
+          "offer": 150.0,
+          "group": null,
+          "stock": 1008.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 155.0,
           "offer": 150.0,
           "group": null,
@@ -80334,6 +80985,13 @@
           "offer": 55.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 55.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -81114,6 +81772,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 400.0,
+          "offer": 390.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 400.0,
           "offer": 390.0,
           "group": null,
@@ -81902,6 +82567,13 @@
           "offer": 995.0,
           "group": 979.0,
           "stock": 1093.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1000.0,
+          "offer": 995.0,
+          "group": 979.0,
+          "stock": 1063.0
         }
       ]
     },
@@ -82682,6 +83354,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 300.0,
+          "offer": 245.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 300.0,
           "offer": 245.0,
           "group": null,
@@ -83470,6 +84149,13 @@
           "offer": 174.0,
           "group": null,
           "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 180.0,
+          "offer": 174.0,
+          "group": null,
+          "stock": 1005.0
         }
       ]
     },
@@ -84250,6 +84936,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 170.0,
+          "offer": 165.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 170.0,
           "offer": 165.0,
           "group": null,
@@ -85038,6 +85731,13 @@
           "offer": 188.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 190.0,
+          "offer": 188.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -85818,6 +86518,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 790.0,
+          "offer": 770.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 790.0,
           "offer": 770.0,
           "group": null,
@@ -86606,6 +87313,13 @@
           "offer": 245.0,
           "group": null,
           "stock": 1011.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 300.0,
+          "offer": 245.0,
+          "group": null,
+          "stock": 1007.0
         }
       ]
     },
@@ -87386,6 +88100,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 90.0,
+          "offer": 88.0,
+          "group": null,
+          "stock": 1008.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 90.0,
           "offer": 88.0,
           "group": null,
@@ -88174,6 +88895,13 @@
           "offer": 400.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 420.0,
+          "offer": 400.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -88954,6 +89682,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 130.0,
+          "offer": 121.0,
+          "group": null,
+          "stock": 1010.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 130.0,
           "offer": 121.0,
           "group": null,
@@ -89742,6 +90477,13 @@
           "offer": 81.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 85.0,
+          "offer": 81.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -90526,6 +91268,13 @@
           "offer": 95.0,
           "group": null,
           "stock": 1167.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 1161.0
         }
       ]
     },
@@ -91306,6 +92055,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 300.0,
+          "offer": 245.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 300.0,
           "offer": 245.0,
           "group": null,
@@ -92094,6 +92850,13 @@
           "offer": 245.0,
           "group": null,
           "stock": 1030.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 300.0,
+          "offer": 245.0,
+          "group": null,
+          "stock": 1030.0
         }
       ]
     },
@@ -92878,6 +93641,13 @@
           "offer": 42.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 45.0,
+          "offer": 42.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -93662,6 +94432,13 @@
           "offer": 100.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 100.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -94442,6 +95219,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 105.0,
+          "offer": 94.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 105.0,
           "offer": 94.0,
           "group": null,
@@ -95412,6 +96196,13 @@
           "offer": 165.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 175.0,
+          "offer": 165.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -96196,6 +96987,13 @@
           "offer": 102.0,
           "group": 92.0,
           "stock": 1060.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 106.0,
+          "offer": 102.0,
+          "group": 92.0,
+          "stock": 1059.0
         }
       ]
     },
@@ -96980,6 +97778,13 @@
           "offer": 400.0,
           "group": null,
           "stock": 1007.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 415.0,
+          "offer": 400.0,
+          "group": null,
+          "stock": 1006.0
         }
       ]
     },
@@ -97760,6 +98565,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 100.0,
+          "offer": 99.0,
+          "group": 87.0,
+          "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 100.0,
           "offer": 99.0,
           "group": 87.0,
@@ -98548,6 +99360,13 @@
           "offer": 34.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 35.0,
+          "offer": 34.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -99332,6 +100151,13 @@
           "offer": 20.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 23.0,
+          "offer": 20.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -100112,6 +100938,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 65.0,
+          "offer": 65.0,
+          "group": null,
+          "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 65.0,
           "offer": 65.0,
           "group": null,
@@ -101082,6 +101915,13 @@
           "offer": 70.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 70.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -101866,6 +102706,13 @@
           "offer": 240.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 250.0,
+          "offer": 240.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -102034,6 +102881,13 @@
           "offer": 1012.0,
           "group": 1000.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1014.0,
+          "offer": 1012.0,
+          "group": 1000.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -102156,6 +103010,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 408.0,
+          "offer": 405.0,
+          "group": 399.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 408.0,
           "offer": 405.0,
           "group": 399.0,
@@ -103021,6 +103882,13 @@
           "offer": 189.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 200.0,
+          "offer": 189.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -103801,6 +104669,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 399.0,
+          "offer": 389.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 399.0,
           "offer": 389.0,
           "group": null,
@@ -104589,6 +105464,13 @@
           "offer": 220.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 230.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -105369,6 +106251,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 500.0,
+          "offer": 480.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 500.0,
           "offer": 480.0,
           "group": null,
@@ -106157,6 +107046,13 @@
           "offer": 320.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 330.0,
+          "offer": 320.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -106941,6 +107837,13 @@
           "offer": 305.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 320.0,
+          "offer": 305.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -107721,6 +108624,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 590.0,
+          "offer": 570.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 590.0,
           "offer": 570.0,
           "group": null,
@@ -108684,6 +109594,13 @@
           "offer": 140.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 145.0,
+          "offer": 140.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -109464,6 +110381,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 155.0,
+          "offer": 135.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 155.0,
           "offer": 135.0,
           "group": null,
@@ -110252,6 +111176,13 @@
           "offer": 32.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 35.0,
+          "offer": 32.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -111032,6 +111963,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 25.0,
+          "offer": 25.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 25.0,
           "offer": 25.0,
           "group": null,
@@ -111820,6 +112758,13 @@
           "offer": 39.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 40.0,
+          "offer": 39.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -112600,6 +113545,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 55.0,
+          "offer": 50.0,
+          "group": null,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 55.0,
           "offer": 50.0,
           "group": null,
@@ -113388,6 +114340,13 @@
           "offer": 67.0,
           "group": null,
           "stock": 1003.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 67.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -114137,6 +115096,13 @@
           "offer": 40.0,
           "group": null,
           "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 42.0,
+          "offer": 40.0,
+          "group": null,
+          "stock": 1006.0
         }
       ]
     },
@@ -114917,6 +115883,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 65.0,
+          "offer": 55.0,
+          "group": null,
+          "stock": 1012.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 65.0,
           "offer": 55.0,
           "group": null,
@@ -115705,6 +116678,13 @@
           "offer": 58.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 58.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -116485,6 +117465,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 970.0,
+          "offer": 960.0,
+          "group": null,
+          "stock": 1028.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 970.0,
           "offer": 960.0,
           "group": null,
@@ -117273,6 +118260,13 @@
           "offer": 720.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 750.0,
+          "offer": 720.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -118053,6 +119047,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 175.0,
+          "offer": 170.0,
+          "group": null,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 175.0,
           "offer": 170.0,
           "group": null,
@@ -118841,6 +119842,13 @@
           "offer": 225.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 240.0,
+          "offer": 225.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -119621,6 +120629,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 240.0,
+          "offer": 225.0,
+          "group": null,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 240.0,
           "offer": 225.0,
           "group": null,
@@ -120409,6 +121424,13 @@
           "offer": 145.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 150.0,
+          "offer": 145.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -121189,6 +122211,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 20.0,
+          "offer": 20.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 20.0,
           "offer": 20.0,
           "group": null,
@@ -121977,6 +123006,13 @@
           "offer": 55.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 55.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -122757,6 +123793,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 60.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 60.0,
           "group": null,
@@ -123545,6 +124588,13 @@
           "offer": 85.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 85.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -124325,6 +125375,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 415.0,
+          "offer": 405.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 415.0,
           "offer": 405.0,
           "group": null,
@@ -125561,6 +126618,13 @@
           "offer": 55.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 55.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -126341,6 +127405,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 42.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 42.0,
           "group": null,
@@ -127129,6 +128200,13 @@
           "offer": 75.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -127909,6 +128987,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 75.0,
           "group": null,
@@ -128697,6 +129782,13 @@
           "offer": 640.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 890.0,
+          "offer": 640.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -129481,6 +130573,13 @@
           "offer": 112.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 120.0,
+          "offer": 112.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -130261,6 +131360,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 35.0,
+          "offer": 33.0,
+          "group": null,
+          "stock": 1003.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 35.0,
           "offer": 33.0,
           "group": null,
@@ -131049,6 +132155,13 @@
           "offer": 125.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 140.0,
+          "offer": 125.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -131829,6 +132942,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 67.0,
+          "group": null,
+          "stock": 1016.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 67.0,
           "group": null,
@@ -132617,6 +133737,13 @@
           "offer": 940.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 950.0,
+          "offer": 940.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -133397,6 +134524,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 480.0,
+          "offer": 470.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 480.0,
           "offer": 470.0,
           "group": null,
@@ -134185,6 +135319,13 @@
           "offer": 128.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 128.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -134965,6 +136106,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 160.0,
+          "offer": 155.0,
+          "group": null,
+          "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 160.0,
           "offer": 155.0,
           "group": null,
@@ -135753,6 +136901,13 @@
           "offer": 43.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 48.0,
+          "offer": 43.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -136533,6 +137688,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 180.0,
+          "offer": 170.0,
+          "group": null,
+          "stock": 1024.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 180.0,
           "offer": 170.0,
           "group": null,
@@ -137496,6 +138658,13 @@
           "offer": 145.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 150.0,
+          "offer": 145.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -138276,6 +139445,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 70.0,
+          "offer": 68.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 70.0,
           "offer": 68.0,
           "group": null,
@@ -139064,6 +140240,13 @@
           "offer": 125.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.0,
+          "offer": 125.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -139844,6 +141027,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 130.0,
+          "offer": 120.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 130.0,
           "offer": 120.0,
           "group": null,
@@ -140632,6 +141822,13 @@
           "offer": 210.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 220.0,
+          "offer": 210.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -141412,6 +142609,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 180.0,
+          "offer": 170.0,
+          "group": null,
+          "stock": 1004.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 180.0,
           "offer": 170.0,
           "group": null,
@@ -142200,6 +143404,13 @@
           "offer": 295.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 310.0,
+          "offer": 295.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -142980,6 +144191,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 160.0,
+          "offer": 155.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 160.0,
           "offer": 155.0,
           "group": null,
@@ -143768,6 +144986,13 @@
           "offer": 70.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 70.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -144548,6 +145773,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 75.0,
+          "offer": 70.0,
+          "group": null,
+          "stock": 1003.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 75.0,
           "offer": 70.0,
           "group": null,
@@ -145336,6 +146568,13 @@
           "offer": 820.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 825.0,
+          "offer": 820.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -146116,6 +147355,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 65.0,
+          "offer": 60.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 65.0,
           "offer": 60.0,
           "group": null,
@@ -146904,6 +148150,13 @@
           "offer": 95.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -147688,6 +148941,13 @@
           "offer": 195.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 195.0,
+          "offer": 195.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -148468,6 +149728,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 15.0,
+          "offer": 12.0,
+          "group": null,
+          "stock": 1017.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 15.0,
           "offer": 12.0,
           "group": null,
@@ -149256,6 +150523,13 @@
           "offer": 84.0,
           "group": null,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 120.0,
+          "offer": 84.0,
+          "group": null,
+          "stock": 1001.0
         }
       ]
     },
@@ -150036,6 +151310,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 65.0,
+          "offer": 65.0,
+          "group": null,
+          "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 65.0,
           "offer": 65.0,
           "group": null,
@@ -150824,6 +152105,13 @@
           "offer": 229.0,
           "group": null,
           "stock": 1036.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 230.0,
+          "offer": 229.0,
+          "group": null,
+          "stock": 1036.0
         }
       ]
     },
@@ -151604,6 +152892,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 950.0,
+          "offer": 938.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 950.0,
           "offer": 938.0,
           "group": null,
@@ -152392,6 +153687,13 @@
           "offer": 62.0,
           "group": null,
           "stock": 1025.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 65.0,
+          "offer": 62.0,
+          "group": null,
+          "stock": 1025.0
         }
       ]
     },
@@ -153172,6 +154474,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 345.0,
+          "offer": 330.0,
+          "group": null,
+          "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 345.0,
           "offer": 330.0,
           "group": null,
@@ -153960,6 +155269,13 @@
           "offer": 110.0,
           "group": null,
           "stock": 1013.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 125.0,
+          "offer": 110.0,
+          "group": null,
+          "stock": 1013.0
         }
       ]
     },
@@ -154740,6 +156056,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 80.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 80.0,
           "offer": 75.0,
           "group": null,
@@ -155528,6 +156851,13 @@
           "offer": 85.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 85.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -156308,6 +157638,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 95.0,
+          "offer": 90.0,
+          "group": null,
+          "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 95.0,
           "offer": 90.0,
           "group": null,
@@ -157096,6 +158433,13 @@
           "offer": 105.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 110.0,
+          "offer": 105.0,
+          "group": null,
+          "stock": 1002.0
         }
       ]
     },
@@ -157876,6 +159220,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 175.0,
+          "offer": 160.0,
+          "group": null,
+          "stock": 991.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 175.0,
           "offer": 160.0,
           "group": null,
@@ -158664,6 +160015,13 @@
           "offer": 135.0,
           "group": null,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 140.0,
+          "offer": 135.0,
+          "group": null,
+          "stock": 1000.0
         }
       ]
     },
@@ -158937,6 +160295,13 @@
           "offer": 204.0,
           "group": 203.0,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 207.0,
+          "offer": 204.0,
+          "group": 203.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -159721,6 +161086,13 @@
           "offer": 77.0,
           "group": null,
           "stock": 1002.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 80.0,
+          "offer": 77.0,
+          "group": null,
+          "stock": 1003.0
         }
       ]
     },
@@ -160242,6 +161614,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 290.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 290.0,
           "offer": 220.0,
           "group": null,
@@ -161016,6 +162395,13 @@
           "offer": 125.0,
           "group": 115.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 170.0,
+          "offer": 125.0,
+          "group": 115.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -161775,6 +163161,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1950.0,
+          "offer": 1350.0,
+          "group": 1299.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1950.0,
           "offer": 1350.0,
           "group": 1299.0,
@@ -162542,6 +163935,13 @@
           "offer": 1269.0,
           "group": 1130.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1650.0,
+          "offer": 1269.0,
+          "group": 1130.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -163301,6 +164701,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1450.0,
+          "offer": 1149.0,
+          "group": 990.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1450.0,
           "offer": 1149.0,
           "group": 990.0,
@@ -164817,6 +166224,13 @@
           "offer": 849.0,
           "group": 729.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1100.0,
+          "offer": 849.0,
+          "group": 729.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -165576,6 +166990,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1100.0,
+          "offer": 999.0,
+          "group": 715.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1100.0,
           "offer": 999.0,
           "group": 715.0,
@@ -166343,6 +167764,13 @@
           "offer": 1049.0,
           "group": 715.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1100.0,
+          "offer": 1049.0,
+          "group": 715.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -167102,6 +168530,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1100.0,
+          "offer": 899.0,
+          "group": 715.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1100.0,
           "offer": 899.0,
           "group": 715.0,
@@ -167869,6 +169304,13 @@
           "offer": 899.0,
           "group": 715.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1100.0,
+          "offer": 899.0,
+          "group": 715.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -168628,6 +170070,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1100.0,
+          "offer": 949.0,
+          "group": 715.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1100.0,
           "offer": 949.0,
           "group": 715.0,
@@ -169395,6 +170844,13 @@
           "offer": 799.0,
           "group": 699.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 799.0,
+          "group": 699.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -170154,6 +171610,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 840.0,
+          "group": 650.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 840.0,
           "group": 650.0,
@@ -170921,6 +172384,13 @@
           "offer": 929.0,
           "group": 799.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 929.0,
+          "group": 799.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -171680,6 +173150,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 859.0,
+          "group": 650.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 859.0,
           "group": 650.0,
@@ -172447,6 +173924,13 @@
           "offer": 999.0,
           "group": 849.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 999.0,
+          "group": 849.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -173206,6 +174690,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 849.0,
+          "group": 650.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 849.0,
           "group": 650.0,
@@ -173973,6 +175464,13 @@
           "offer": 999.0,
           "group": 849.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 999.0,
+          "group": 849.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -174732,6 +176230,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 850.0,
+          "group": 779.0,
+          "stock": 1009.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 850.0,
           "group": 779.0,
@@ -175499,6 +177004,13 @@
           "offer": 779.0,
           "group": 615.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 890.0,
+          "offer": 779.0,
+          "group": 615.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -176258,6 +177770,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 810.0,
+          "group": 770.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 810.0,
           "group": 770.0,
@@ -177025,6 +178544,13 @@
           "offer": 949.0,
           "group": 835.0,
           "stock": 1005.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 949.0,
+          "group": 835.0,
+          "stock": 1005.0
         }
       ]
     },
@@ -177784,6 +179310,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 890.0,
+          "offer": 779.0,
+          "group": 605.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 890.0,
           "offer": 779.0,
           "group": 605.0,
@@ -178551,6 +180084,13 @@
           "offer": 1049.0,
           "group": 949.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 1049.0,
+          "group": 949.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -179314,6 +180854,13 @@
           "offer": 699.0,
           "group": 605.0,
           "stock": 1001.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 890.0,
+          "offer": 699.0,
+          "group": 605.0,
+          "stock": 1001.0
         }
       ]
     },
@@ -179888,6 +181435,13 @@
           "offer": 413.0,
           "group": 410.0,
           "stock": 1029.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 414.0,
+          "offer": 413.0,
+          "group": 410.0,
+          "stock": 1038.0
         }
       ]
     },
@@ -180567,6 +182121,13 @@
           "offer": 94.0,
           "group": null,
           "stock": 1158.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 105.0,
+          "offer": 94.0,
+          "group": null,
+          "stock": 1158.0
         }
       ]
     },
@@ -181238,6 +182799,13 @@
           "price": 105.0,
           "offer": 95.0,
           "group": 78.0,
+          "stock": 97.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 105.0,
+          "offer": 95.0,
+          "group": 65.0,
           "stock": 97.0
         }
       ]
@@ -181911,6 +183479,13 @@
           "offer": 70.0,
           "group": 62.0,
           "stock": 479.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 70.0,
+          "group": 62.0,
+          "stock": 464.0
         }
       ]
     },
@@ -182583,6 +184158,13 @@
           "offer": 70.0,
           "group": 59.0,
           "stock": 377.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 70.0,
+          "group": 59.0,
+          "stock": 345.0
         }
       ]
     },
@@ -183234,6 +184816,13 @@
           "offer": 85.0,
           "group": 75.0,
           "stock": 454.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 90.0,
+          "offer": 85.0,
+          "group": 75.0,
+          "stock": 454.0
         }
       ]
     },
@@ -183860,6 +185449,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 85.0,
+          "offer": 80.0,
+          "group": 68.0,
+          "stock": 426.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 85.0,
           "offer": 80.0,
           "group": 68.0,
@@ -185579,6 +187175,13 @@
           "offer": 109.0,
           "group": 106.0,
           "stock": 156.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 110.0,
+          "offer": 109.0,
+          "group": 106.0,
+          "stock": 99.0
         }
       ]
     },
@@ -186195,6 +187798,13 @@
           "offer": 85.0,
           "group": 76.0,
           "stock": 42.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 90.0,
+          "offer": 85.0,
+          "group": 76.0,
+          "stock": 40.0
         }
       ]
     },
@@ -186709,6 +188319,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 70.0,
+          "offer": 65.0,
+          "group": null,
+          "stock": 41.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 70.0,
           "offer": 65.0,
           "group": null,
@@ -187329,6 +188946,13 @@
           "offer": 445.0,
           "group": 420.0,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 480.0,
+          "offer": 445.0,
+          "group": 420.0,
+          "stock": 1.0
         }
       ]
     },
@@ -187941,6 +189565,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 950.0,
+          "offer": 899.0,
+          "group": 849.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 950.0,
           "offer": 899.0,
           "group": 849.0,
@@ -188561,6 +190192,13 @@
           "offer": 380.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 390.0,
+          "offer": 380.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -189173,6 +190811,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 770.0,
+          "offer": 750.0,
+          "group": null,
+          "stock": 11.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 770.0,
           "offer": 750.0,
           "group": null,
@@ -189793,6 +191438,13 @@
           "offer": 380.0,
           "group": null,
           "stock": 32.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 390.0,
+          "offer": 380.0,
+          "group": null,
+          "stock": 31.0
         }
       ]
     },
@@ -190405,6 +192057,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 770.0,
+          "offer": 750.0,
+          "group": 699.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 770.0,
           "offer": 750.0,
           "group": 699.0,
@@ -191025,6 +192684,13 @@
           "offer": 143.0,
           "group": null,
           "stock": 19.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 150.0,
+          "offer": 143.0,
+          "group": null,
+          "stock": 19.0
         }
       ]
     },
@@ -191637,6 +193303,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 180.0,
+          "offer": 175.0,
+          "group": null,
+          "stock": 35.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 180.0,
           "offer": 175.0,
           "group": null,
@@ -192257,6 +193930,13 @@
           "offer": 74.0,
           "group": null,
           "stock": 7.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 74.0,
+          "group": null,
+          "stock": 7.0
         }
       ]
     },
@@ -192869,6 +194549,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 66.0,
+          "offer": 65.0,
+          "group": null,
+          "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 66.0,
           "offer": 65.0,
           "group": null,
@@ -194140,6 +195827,13 @@
           "offer": 185.0,
           "group": 136.0,
           "stock": 1938.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 200.0,
+          "offer": 145.0,
+          "group": 135.0,
+          "stock": 1879.0
         }
       ]
     },
@@ -194616,6 +196310,13 @@
           "offer": 639.0,
           "group": null,
           "stock": 75.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 747.0,
+          "offer": 639.0,
+          "group": null,
+          "stock": 69.0
         }
       ]
     },
@@ -195102,6 +196803,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1900.0,
+          "offer": 1750.0,
+          "group": 1700.0,
+          "stock": 50.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1900.0,
           "offer": 1750.0,
           "group": 1700.0,
@@ -195617,6 +197325,13 @@
           "offer": 1950.0,
           "group": 1800.0,
           "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2000.0,
+          "offer": 1950.0,
+          "group": 1800.0,
+          "stock": 1.0
         }
       ]
     },
@@ -196576,6 +198291,13 @@
           "offer": 6970.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 7412.0,
+          "offer": 6970.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -197069,6 +198791,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 5880.0,
+          "offer": 5565.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 5880.0,
           "offer": 5565.0,
           "group": null,
@@ -197570,6 +199299,13 @@
           "offer": 2999.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3270.0,
+          "offer": 2999.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -198035,6 +199771,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1010.0,
+          "offer": 960.0,
+          "group": null,
+          "stock": 20.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1010.0,
           "offer": 960.0,
           "group": null,
@@ -198508,6 +200251,13 @@
           "offer": 470.0,
           "group": null,
           "stock": 20.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 520.0,
+          "offer": 470.0,
+          "group": null,
+          "stock": 20.0
         }
       ]
     },
@@ -198977,6 +200727,13 @@
           "offer": 375.0,
           "group": null,
           "stock": 119.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 478.0,
+          "offer": 375.0,
+          "group": null,
+          "stock": 116.0
         }
       ]
     },
@@ -199446,6 +201203,13 @@
           "offer": 580.0,
           "group": null,
           "stock": 90.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 695.0,
+          "offer": 580.0,
+          "group": null,
+          "stock": 90.0
         }
       ]
     },
@@ -199873,6 +201637,13 @@
           "offer": 50.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 55.0,
+          "offer": 50.0,
+          "group": null,
+          "stock": 3.0
         }
       ]
     },
@@ -200286,6 +202057,13 @@
           "offer": 45.0,
           "group": null,
           "stock": 1040.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 1040.0
         }
       ]
     },
@@ -200622,6 +202400,13 @@
           "offer": 85.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 90.0,
+          "offer": 85.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -200905,6 +202690,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 650.0,
+          "offer": 620.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 650.0,
           "offer": 620.0,
           "group": null,
@@ -201196,6 +202988,13 @@
           "offer": 550.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 600.0,
+          "offer": 550.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -201479,6 +203278,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 990.0,
+          "offer": 850.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 990.0,
           "offer": 850.0,
           "group": null,
@@ -201770,6 +203576,13 @@
           "offer": 550.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 599.0,
+          "offer": 550.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -202053,6 +203866,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1000.0,
+          "offer": 950.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1000.0,
           "offer": 950.0,
           "group": null,
@@ -202344,6 +204164,13 @@
           "offer": 320.0,
           "group": null,
           "stock": 6.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 350.0,
+          "offer": 320.0,
+          "group": null,
+          "stock": 11.0
         }
       ]
     },
@@ -202627,6 +204454,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 900.0,
+          "offer": 850.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 900.0,
           "offer": 850.0,
           "group": null,
@@ -202918,6 +204752,13 @@
           "offer": 650.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 700.0,
+          "offer": 650.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -203201,6 +205042,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 999.0,
+          "offer": 950.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 999.0,
           "offer": 950.0,
           "group": null,
@@ -203492,6 +205340,13 @@
           "offer": 1200.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1250.0,
+          "offer": 1200.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -203775,6 +205630,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1400.0,
+          "offer": 1300.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1400.0,
           "offer": 1300.0,
           "group": null,
@@ -204066,6 +205928,13 @@
           "offer": 1190.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1250.0,
+          "offer": 1190.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -204349,6 +206218,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1300.0,
+          "offer": 1240.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1300.0,
           "offer": 1240.0,
           "group": null,
@@ -204640,6 +206516,13 @@
           "offer": 850.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 900.0,
+          "offer": 850.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -204927,6 +206810,13 @@
           "offer": 650.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 700.0,
+          "offer": 650.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -205175,6 +207065,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 750.0,
+          "offer": 700.0,
+          "group": 670.0,
+          "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 750.0,
           "offer": 700.0,
           "group": 670.0,
@@ -205431,6 +207328,13 @@
           "offer": 350.0,
           "group": 320.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 360.0,
+          "offer": 350.0,
+          "group": 320.0,
+          "stock": 0.0
         }
       ]
     },
@@ -205679,6 +207583,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 550.0,
+          "offer": 530.0,
+          "group": 500.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 550.0,
           "offer": 530.0,
           "group": 500.0,
@@ -205935,6 +207846,13 @@
           "offer": 480.0,
           "group": 450.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 550.0,
+          "offer": 480.0,
+          "group": 450.0,
+          "stock": 0.0
         }
       ]
     },
@@ -206187,6 +208105,13 @@
           "offer": 560.0,
           "group": 530.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 600.0,
+          "offer": 560.0,
+          "group": 530.0,
+          "stock": 0.0
         }
       ]
     },
@@ -206435,6 +208360,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 500.0,
+          "offer": 480.0,
+          "group": 450.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 500.0,
           "offer": 480.0,
           "group": 450.0,
@@ -206733,6 +208665,13 @@
           "offer": 400.0,
           "group": 370.0,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 420.0,
+          "offer": 400.0,
+          "group": 370.0,
+          "stock": 1.0
         }
       ]
     },
@@ -206981,6 +208920,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 420.0,
+          "offer": 400.0,
+          "group": 350.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 420.0,
           "offer": 400.0,
           "group": 350.0,
@@ -207237,6 +209183,13 @@
           "offer": 340.0,
           "group": 310.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 360.0,
+          "offer": 340.0,
+          "group": 310.0,
+          "stock": 0.0
         }
       ]
     },
@@ -207485,6 +209438,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 380.0,
+          "offer": 350.0,
+          "group": null,
+          "stock": 18.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 380.0,
           "offer": 350.0,
           "group": null,
@@ -207741,6 +209701,13 @@
           "offer": 340.0,
           "group": 280.0,
           "stock": 13.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 360.0,
+          "offer": 340.0,
+          "group": 280.0,
+          "stock": 13.0
         }
       ]
     },
@@ -207982,6 +209949,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 180.0,
+          "offer": 158.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 180.0,
           "offer": 158.0,
           "group": null,
@@ -208231,6 +210205,13 @@
           "offer": 154.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 180.0,
+          "offer": 154.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -208476,6 +210457,13 @@
           "offer": 137.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 160.0,
+          "offer": 137.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -208717,6 +210705,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 85.0,
+          "offer": 75.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 85.0,
           "offer": 75.0,
           "group": null,
@@ -209043,6 +211038,13 @@
           "offer": 400.0,
           "group": 370.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 420.0,
+          "offer": 400.0,
+          "group": 370.0,
+          "stock": 0.0
         }
       ]
     },
@@ -209284,6 +211286,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 900.0,
+          "offer": 800.0,
+          "group": 750.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 900.0,
           "offer": 800.0,
           "group": 750.0,
@@ -209533,6 +211542,13 @@
           "offer": 1000.0,
           "group": 950.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1100.0,
+          "offer": 1000.0,
+          "group": 950.0,
+          "stock": 0.0
         }
       ]
     },
@@ -209774,6 +211790,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1100.0,
+          "offer": 1000.0,
+          "group": 950.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1100.0,
           "offer": 1000.0,
           "group": 950.0,
@@ -210023,6 +212046,13 @@
           "offer": 350.0,
           "group": null,
           "stock": 20.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 360.0,
+          "offer": 350.0,
+          "group": null,
+          "stock": 20.0
         }
       ]
     },
@@ -210264,6 +212294,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1600.0,
+          "offer": 1500.0,
+          "group": 1450.0,
+          "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1600.0,
           "offer": 1500.0,
           "group": 1450.0,
@@ -210513,6 +212550,13 @@
           "offer": 1150.0,
           "group": 1100.0,
           "stock": 1000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1200.0,
+          "offer": 1150.0,
+          "group": 1100.0,
+          "stock": 1000.0
         }
       ]
     },
@@ -210747,6 +212791,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 25.0,
+          "offer": 21.0,
+          "group": null,
+          "stock": 5.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 25.0,
           "offer": 21.0,
           "group": null,
@@ -210989,6 +213040,13 @@
           "offer": 54.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 54.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -211223,6 +213281,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 55.0,
+          "offer": 48.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 55.0,
           "offer": 48.0,
           "group": null,
@@ -211465,6 +213530,13 @@
           "offer": 40.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 45.0,
+          "offer": 40.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -211699,6 +213771,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 45.0,
           "group": null,
@@ -211941,6 +214020,13 @@
           "offer": 58.0,
           "group": null,
           "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 65.0,
+          "offer": 58.0,
+          "group": null,
+          "stock": 2.0
         }
       ]
     },
@@ -212175,6 +214261,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 130.0,
+          "offer": 117.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 130.0,
           "offer": 117.0,
           "group": null,
@@ -212417,6 +214510,13 @@
           "offer": 44.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 44.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -212651,6 +214751,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 45.0,
           "group": null,
@@ -212893,6 +215000,13 @@
           "offer": 76.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 85.0,
+          "offer": 76.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -213127,6 +215241,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 85.0,
+          "offer": 76.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 85.0,
           "offer": 76.0,
           "group": null,
@@ -213369,6 +215490,13 @@
           "offer": 44.0,
           "group": null,
           "stock": 3.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 50.0,
+          "offer": 44.0,
+          "group": null,
+          "stock": 3.0
         }
       ]
     },
@@ -213603,6 +215731,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 20.0,
+          "offer": 18.0,
+          "group": null,
+          "stock": 10.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 20.0,
           "offer": 18.0,
           "group": null,
@@ -213845,6 +215980,13 @@
           "offer": 22.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 25.0,
+          "offer": 22.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -214079,6 +216221,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 25.0,
+          "offer": 22.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 25.0,
           "offer": 22.0,
           "group": null,
@@ -214321,6 +216470,13 @@
           "offer": 18.0,
           "group": null,
           "stock": 6.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 20.0,
+          "offer": 18.0,
+          "group": null,
+          "stock": 6.0
         }
       ]
     },
@@ -214555,6 +216711,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 160.0,
+          "offer": 144.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 160.0,
           "offer": 144.0,
           "group": null,
@@ -214797,6 +216960,13 @@
           "offer": 351.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 390.0,
+          "offer": 351.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -215031,6 +217201,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 330.0,
+          "offer": 297.0,
+          "group": null,
+          "stock": 3.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 330.0,
           "offer": 297.0,
           "group": null,
@@ -215273,6 +217450,13 @@
           "offer": 202.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 225.0,
+          "offer": 202.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -215507,6 +217691,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 350.0,
+          "offer": 315.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 350.0,
           "offer": 315.0,
           "group": null,
@@ -215749,6 +217940,13 @@
           "offer": 531.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 590.0,
+          "offer": 531.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -215983,6 +218181,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 590.0,
+          "offer": 531.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 590.0,
           "offer": 531.0,
           "group": null,
@@ -216225,6 +218430,13 @@
           "offer": 63.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 70.0,
+          "offer": 63.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -216459,6 +218671,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 150.0,
+          "offer": 135.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 150.0,
           "offer": 135.0,
           "group": null,
@@ -216701,6 +218920,13 @@
           "offer": 21.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 25.0,
+          "offer": 21.0,
+          "group": null,
+          "stock": 2.0
         }
       ]
     },
@@ -216935,6 +219161,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 50.0,
+          "offer": 45.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 50.0,
           "offer": 45.0,
           "group": null,
@@ -217177,6 +219410,13 @@
           "offer": 104.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 115.0,
+          "offer": 104.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -217411,6 +219651,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 300.0,
+          "offer": 268.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 300.0,
           "offer": 268.0,
           "group": null,
@@ -217653,6 +219900,13 @@
           "offer": 270.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 300.0,
+          "offer": 270.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -217887,6 +220141,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 300.0,
+          "offer": 270.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 300.0,
           "offer": 270.0,
           "group": null,
@@ -218129,6 +220390,13 @@
           "offer": 104.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 115.0,
+          "offer": 104.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -218363,6 +220631,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 115.0,
+          "offer": 105.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 115.0,
           "offer": 105.0,
           "group": null,
@@ -218605,6 +220880,13 @@
           "offer": 50.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 55.0,
+          "offer": 50.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -218839,6 +221121,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 100.0,
+          "offer": 90.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 100.0,
           "offer": 90.0,
           "group": null,
@@ -219081,6 +221370,13 @@
           "offer": 68.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 75.0,
+          "offer": 68.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -219315,6 +221611,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 175.0,
+          "offer": 158.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 175.0,
           "offer": 158.0,
           "group": null,
@@ -219557,6 +221860,13 @@
           "offer": 86.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 95.0,
+          "offer": 86.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -219756,6 +222066,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 260.0,
+          "offer": 230.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 260.0,
           "offer": 230.0,
           "group": null,
@@ -219963,6 +222280,13 @@
           "offer": 650.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 680.0,
+          "offer": 650.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -220155,6 +222479,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 9100.0,
+          "offer": 8840.0,
+          "group": 7140.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 9100.0,
           "offer": 8840.0,
           "group": 7140.0,
@@ -220355,6 +222686,13 @@
           "offer": 11340.0,
           "group": 8820.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 11900.0,
+          "offer": 11340.0,
+          "group": 8820.0,
+          "stock": 0.0
         }
       ]
     },
@@ -220547,6 +222885,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 9900.0,
+          "offer": 9452.0,
+          "group": 7140.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 9900.0,
           "offer": 9452.0,
           "group": 7140.0,
@@ -220747,6 +223092,13 @@
           "offer": 16124.0,
           "group": 12180.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 17500.0,
+          "offer": 16124.0,
+          "group": 12180.0,
+          "stock": 0.0
         }
       ]
     },
@@ -220939,6 +223291,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 11850.0,
+          "offer": 10575.0,
+          "group": 7399.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 11850.0,
           "offer": 10575.0,
           "group": 7399.0,
@@ -221139,6 +223498,13 @@
           "offer": 12580.0,
           "group": 7140.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 13900.0,
+          "offer": 12580.0,
+          "group": 7140.0,
+          "stock": 0.0
         }
       ]
     },
@@ -221335,6 +223701,13 @@
           "offer": 15120.0,
           "group": 11760.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 15500.0,
+          "offer": 15120.0,
+          "group": 11760.0,
+          "stock": 0.0
         }
       ]
     },
@@ -221517,6 +223890,13 @@
           "offer": 690.0,
           "group": 590.0,
           "stock": 13.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 720.0,
+          "offer": 690.0,
+          "group": 590.0,
+          "stock": 13.0
         }
       ]
     },
@@ -221685,6 +224065,13 @@
           "offer": 57.0,
           "group": null,
           "stock": 3.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 57.0,
+          "group": null,
+          "stock": 5.0
         }
       ]
     },
@@ -221849,6 +224236,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 400.0,
+          "offer": 380.0,
+          "group": null,
+          "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 400.0,
           "offer": 380.0,
           "group": null,
@@ -222021,6 +224415,13 @@
           "offer": 190.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 200.0,
+          "offer": 190.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -222185,6 +224586,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 1500.0,
+          "offer": 1500.0,
+          "group": 1300.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 1500.0,
           "offer": 1500.0,
           "group": 1300.0,
@@ -222357,6 +224765,13 @@
           "offer": 2600.0,
           "group": 2100.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2600.0,
+          "offer": 2600.0,
+          "group": 2100.0,
+          "stock": 0.0
         }
       ]
     },
@@ -222521,6 +224936,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 3000.0,
+          "offer": 3000.0,
+          "group": 2550.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 3000.0,
           "offer": 3000.0,
           "group": 2550.0,
@@ -222693,6 +225115,13 @@
           "offer": 3500.0,
           "group": 2900.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3500.0,
+          "offer": 3500.0,
+          "group": 2900.0,
+          "stock": 0.0
         }
       ]
     },
@@ -222857,6 +225286,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 2600.0,
+          "offer": 2600.0,
+          "group": 2100.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 2600.0,
           "offer": 2600.0,
           "group": 2100.0,
@@ -223029,6 +225465,13 @@
           "offer": 3000.0,
           "group": 2550.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3000.0,
+          "offer": 3000.0,
+          "group": 2550.0,
+          "stock": 0.0
         }
       ]
     },
@@ -223197,6 +225640,13 @@
           "offer": 3500.0,
           "group": 2950.0,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3500.0,
+          "offer": 3500.0,
+          "group": 2950.0,
+          "stock": 1.0
         }
       ]
     },
@@ -223333,6 +225783,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 230.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 230.0,
           "offer": 220.0,
           "group": null,
@@ -223477,6 +225934,13 @@
           "offer": 220.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 230.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -223617,6 +226081,13 @@
           "offer": 220.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 230.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -223746,6 +226217,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 200.0,
+          "offer": 195.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 200.0,
           "offer": 195.0,
           "group": null,
@@ -223883,6 +226361,13 @@
           "offer": 335.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 340.0,
+          "offer": 335.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -224012,6 +226497,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 260.0,
+          "offer": 255.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 260.0,
           "offer": 255.0,
           "group": null,
@@ -224149,6 +226641,13 @@
           "offer": 215.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 220.0,
+          "offer": 215.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -224278,6 +226777,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 270.0,
+          "offer": 265.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 270.0,
           "offer": 265.0,
           "group": null,
@@ -224415,6 +226921,13 @@
           "offer": 215.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 220.0,
+          "offer": 215.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -224544,6 +227057,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 230.0,
+          "offer": 220.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 230.0,
           "offer": 220.0,
           "group": null,
@@ -224681,6 +227201,13 @@
           "offer": 270.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 280.0,
+          "offer": 270.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -224814,6 +227341,13 @@
           "offer": 190.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 200.0,
+          "offer": 190.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -224940,6 +227474,13 @@
           "offer": 1700.0,
           "group": 1600.0,
           "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1750.0,
+          "offer": 1700.0,
+          "group": 1600.0,
+          "stock": 2.0
         }
       ]
     },
@@ -225041,6 +227582,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 110.0,
+          "offer": 109.0,
+          "group": null,
+          "stock": 28.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 110.0,
           "offer": 109.0,
           "group": null,
@@ -225164,6 +227712,13 @@
           "offer": 180.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 205.0,
+          "offer": 180.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -225279,6 +227834,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 950.0,
+          "offer": 900.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 950.0,
           "offer": 900.0,
           "group": null,
@@ -225402,6 +227964,13 @@
           "offer": 470.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 480.0,
+          "offer": 470.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -225496,6 +228065,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 400.0,
+          "offer": 400.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 400.0,
           "offer": 400.0,
           "group": null,
@@ -225598,6 +228174,13 @@
           "offer": 650.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 700.0,
+          "offer": 650.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -225696,6 +228279,13 @@
           "offer": 240.0,
           "group": null,
           "stock": 1.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 250.0,
+          "offer": 240.0,
+          "group": null,
+          "stock": 1.0
         }
       ]
     },
@@ -225783,6 +228373,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 880.0,
+          "offer": 850.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 880.0,
           "offer": 850.0,
           "group": null,
@@ -225878,6 +228475,13 @@
           "offer": 575.0,
           "group": null,
           "stock": 95.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 705.0,
+          "offer": 575.0,
+          "group": null,
+          "stock": 92.0
         }
       ]
     },
@@ -225962,6 +228566,13 @@
           "offer": 750.0,
           "group": 650.0,
           "stock": 2.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 800.0,
+          "offer": 750.0,
+          "group": 650.0,
+          "stock": 2.0
         }
       ]
     },
@@ -226039,6 +228650,13 @@
           "offer": 1330.0,
           "group": null,
           "stock": 95.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1375.0,
+          "offer": 1330.0,
+          "group": null,
+          "stock": 92.0
         }
       ]
     },
@@ -226112,6 +228730,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 240.0,
+          "offer": 220.0,
+          "group": 200.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 240.0,
           "offer": 220.0,
           "group": 200.0,
@@ -226193,6 +228818,13 @@
           "offer": 400.0,
           "group": 350.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 480.0,
+          "offer": 400.0,
+          "group": 350.0,
+          "stock": 0.0
         }
       ]
     },
@@ -226266,6 +228898,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 360.0,
+          "offer": 330.0,
+          "group": 280.0,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 360.0,
           "offer": 330.0,
           "group": 280.0,
@@ -226347,6 +228986,13 @@
           "offer": 104.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 106.0,
+          "offer": 104.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -226413,6 +229059,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 970.0,
+          "offer": 950.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 970.0,
           "offer": 950.0,
           "group": null,
@@ -226487,6 +229140,13 @@
           "offer": 270.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 275.0,
+          "offer": 270.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -226557,6 +229217,13 @@
           "offer": 56.0,
           "group": null,
           "stock": 4.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 60.0,
+          "offer": 56.0,
+          "group": null,
+          "stock": 5.0
         }
       ]
     },
@@ -226623,6 +229290,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 360.0,
+          "offer": 350.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 360.0,
           "offer": 350.0,
           "group": null,
@@ -226697,6 +229371,13 @@
           "offer": 200.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 210.0,
+          "offer": 200.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -226763,6 +229444,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 200.0,
+          "offer": 190.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 200.0,
           "offer": 190.0,
           "group": null,
@@ -226837,6 +229525,13 @@
           "offer": 180.0,
           "group": null,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 190.0,
+          "offer": 180.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     },
@@ -226903,6 +229598,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 100.0,
+          "offer": 95.0,
+          "group": null,
+          "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 100.0,
           "offer": 95.0,
           "group": null,
@@ -226977,6 +229679,13 @@
           "offer": 175.0,
           "group": 170.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 180.0,
+          "offer": 175.0,
+          "group": 170.0,
+          "stock": 0.0
         }
       ]
     },
@@ -226986,7 +229695,7 @@
       "slug": "pusti-soybean-oil-pouch-1-kg",
       "sku": "MBxbgOpB",
       "category_id": "37",
-      "category": null,
+      "category": "Oil & Ghee",
       "unit": "Piece",
       "volume": "1",
       "image": "https://sharedealnow.com/storage/2430/Vibrant-Bengali-Sugar-Packaging-Product-Shot.jpg",
@@ -227033,6 +229742,13 @@
           "offer": 203.0,
           "group": 200.0,
           "stock": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 205.0,
+          "offer": 203.0,
+          "group": 200.0,
+          "stock": 0.0
         }
       ]
     },
@@ -227064,6 +229780,13 @@
         },
         {
           "date": "2026-12-04",
+          "price": 390.0,
+          "offer": 370.0,
+          "group": null,
+          "stock": 32.0
+        },
+        {
+          "date": "2026-12-07",
           "price": 390.0,
           "offer": 370.0,
           "group": null,
@@ -227103,6 +229826,181 @@
           "offer": 85.0,
           "group": null,
           "stock": 80.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 100.0,
+          "offer": 85.0,
+          "group": null,
+          "stock": 79.0
+        }
+      ]
+    },
+    "700": {
+      "id": 700,
+      "name": "Isabgul Bhushi (ইসুবগুলের ভুসি) 100gm",
+      "slug": "isabgul-bhushi-isubguler-vusi-100gm",
+      "sku": "PAqJpga5",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2554/isabgul.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 198.0,
+          "offer": 188.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "699": {
+      "id": 699,
+      "name": "White Pepper (সাদা গোলমরিচ) Whole 100gm",
+      "slug": "white-pepper-sada-golmric-whole-100gm",
+      "sku": "cCd3lDS7",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2569/white.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 266.0,
+          "offer": 256.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "698": {
+      "id": 698,
+      "name": "Black Pepper (গোলমরিচ) Whole 100gm",
+      "slug": "black-pepper-golmric-whole-100gm",
+      "sku": "jfbEm7pC",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2568/black.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 209.0,
+          "offer": 199.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "697": {
+      "id": 697,
+      "name": "Kabab Chini (কাবাব চিনি) Whole 100gm",
+      "slug": "kabab-chini-kabab-cini-whole-100gm",
+      "sku": "GebML8pY",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2567/kabab.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 520.0,
+          "offer": 510.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "696": {
+      "id": 696,
+      "name": "Mace (জয়ত্রী) Whole 100gm",
+      "slug": "mace-jztree-whole-100gm",
+      "sku": "xJ2XNAjW",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2566/mace.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 600.0,
+          "offer": 590.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "695": {
+      "id": 695,
+      "name": "Nutmeg (জয়ফল) Whole 100gm",
+      "slug": "nutmeg-jzfl-whole-100gm",
+      "sku": "tsgvfpvG",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2565/nutmeg.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 172.0,
+          "offer": 162.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "694": {
+      "id": 694,
+      "name": "Star Anise (স্টার মশলা) Whole 50gm",
+      "slug": "star-anise-star-msla-whole-50gm",
+      "sku": "a15FtLX2",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "50",
+      "image": "https://sharedealnow.com/storage/2564/star.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 106.0,
+          "offer": 96.0,
+          "group": null,
+          "stock": 0.0
+        }
+      ]
+    },
+    "693": {
+      "id": 693,
+      "name": "Cinnamon (দারুচিনি) Whole 100gm",
+      "slug": "cinnamon-darucini-whole-100gm",
+      "sku": "wSCJPg2a",
+      "category_id": "36",
+      "category": "Spices, Salt & Sauces",
+      "unit": "Gm",
+      "volume": "100",
+      "image": "https://sharedealnow.com/storage/2563/cinnamon.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 104.0,
+          "offer": 94.0,
+          "group": null,
+          "stock": 0.0
         }
       ]
     }
