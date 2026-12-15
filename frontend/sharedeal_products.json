@@ -149,6 +149,13 @@
       "slug": "insecticide-sprays",
       "featured": "1",
       "image": "https://sharedealnow.com/storage/2397/Mosquito-Repellent-Product-Trio.png"
+    },
+    {
+      "id": 54,
+      "name": "Year End Mega Sale",
+      "slug": "year-end-mega-sale",
+      "featured": "0",
+      "image": ""
     }
   ],
   "products": {
@@ -22972,10 +22979,10 @@
         },
         {
           "date": "2026-12-15",
-          "price": 55.0,
-          "offer": 45.0,
+          "price": 60.0,
+          "offer": 55.0,
           "group": null,
-          "stock": 1283.0
+          "stock": 1278.0
         }
       ]
     },
@@ -25525,7 +25532,7 @@
       "name": "Chola Boot (ছোলা বুট) Per KG",
       "slug": "chola-boot-chola-but-per-kg",
       "sku": "yATdEgwd",
-      "category_id": "39",
+      "category_id": "54",
       "category": "Dal, Flour & Sugar",
       "unit": "KG",
       "volume": "1",
@@ -26306,7 +26313,7 @@
           "date": "2026-12-15",
           "price": 165.0,
           "offer": 150.0,
-          "group": 135.0,
+          "group": 110.0,
           "stock": 1120.0
         }
       ]
@@ -27154,7 +27161,7 @@
           "price": 35.0,
           "offer": 22.0,
           "group": null,
-          "stock": 1696.0
+          "stock": 1691.0
         }
       ]
     },
@@ -42458,7 +42465,7 @@
       "name": "Nescafe Classic Coffee 200gm (Pouch)",
       "slug": "nescafe-classic-coffee-200gm-pouch",
       "sku": "LgOxM7Ql",
-      "category_id": "24",
+      "category_id": "54",
       "category": "Tea, Coffee & Drinks",
       "unit": "Piece",
       "volume": "0",
@@ -43288,7 +43295,7 @@
           "date": "2026-12-15",
           "price": 950.0,
           "offer": 945.0,
-          "group": null,
+          "group": 849.0,
           "stock": 1025.0
         }
       ]
@@ -60775,7 +60782,7 @@
           "price": 245.0,
           "offer": 235.0,
           "group": null,
-          "stock": 1001.0
+          "stock": 1000.0
         }
       ]
     },
@@ -108629,7 +108636,7 @@
       "name": "Pusti Fortified Soyabean Oil 5 Litre",
       "slug": "pusti-fortified-soyabean-oil-5-litre",
       "sku": "U9gQTEqj",
-      "category_id": "37",
+      "category_id": "54",
       "category": "Oil & Ghee",
       "unit": "Piece",
       "volume": "1",
@@ -108843,8 +108850,8 @@
           "date": "2026-12-15",
           "price": 1015.0,
           "offer": 1015.0,
-          "group": 1010.0,
-          "stock": 1144.0
+          "group": 999.0,
+          "stock": 1141.0
         }
       ]
     },
@@ -139100,7 +139107,7 @@
       "name": "Pusti Flour (Atta) 2 KG",
       "slug": "pusti-flour-atta-2-kg",
       "sku": "EirGdfnJ",
-      "category_id": "39",
+      "category_id": "54",
       "category": "Dal, Flour & Sugar",
       "unit": "Piece",
       "volume": "1",
@@ -139930,7 +139937,7 @@
           "date": "2026-12-15",
           "price": 140.0,
           "offer": 125.0,
-          "group": null,
+          "group": 115.0,
           "stock": 1002.0
         }
       ]
@@ -181018,9 +181025,9 @@
         },
         {
           "date": "2026-12-15",
-          "price": 1200.0,
-          "offer": 799.0,
-          "group": 699.0,
+          "price": 890.0,
+          "offer": 800.0,
+          "group": 679.0,
           "stock": 1000.0
         }
       ]
@@ -191668,7 +191675,7 @@
           "price": 890.0,
           "offer": 699.0,
           "group": 605.0,
-          "stock": 1001.0
+          "stock": 1000.0
         }
       ]
     },
@@ -195209,7 +195216,7 @@
           "date": "2026-12-15",
           "price": 75.0,
           "offer": 70.0,
-          "group": 59.0,
+          "group": 66.0,
           "stock": 313.0
         }
       ]
@@ -195219,7 +195226,7 @@
       "name": "Premium Miniket by Khan Rice (Natore)",
       "slug": "premium-miniket-by-khan-rice-natore",
       "sku": "D5NA9tNv",
-      "category_id": "35",
+      "category_id": "54",
       "category": "Rice",
       "unit": "KG",
       "volume": "1",
@@ -195902,8 +195909,8 @@
           "date": "2026-12-15",
           "price": 90.0,
           "offer": 85.0,
-          "group": 75.0,
-          "stock": 454.0
+          "group": 63.8,
+          "stock": 434.0
         }
       ]
     },
@@ -206328,11 +206335,11 @@
       "name": "Standard Atash Rice by Khan Rice (Natore)",
       "slug": "standard-atash-rice-by-khan-rice-natore",
       "sku": "ZTjnP4ZB",
-      "category_id": "35",
-      "category": null,
+      "category_id": "54",
+      "category": "Year End Mega Sale",
       "unit": "KG",
       "volume": "1",
-      "image": "https://sharedealnow.com/storage/1226/Standard-Atash-by-Khan-Rice%28Natore%29.jpg",
+      "image": "https://sharedealnow.com/storage/1363/atash-standard-rice.jpg",
       "best_selling": "0",
       "history": [
         {
@@ -206348,6 +206355,13 @@
           "offer": 62.0,
           "group": 56.0,
           "stock": 60.0
+        },
+        {
+          "date": "2026-12-15",
+          "price": 70.0,
+          "offer": 62.0,
+          "group": 59.8,
+          "stock": 65.0
         }
       ]
     },
@@ -207070,7 +207084,7 @@
       "name": "Quality Premium Egg (12Pcs Pack Box)",
       "slug": "quality-premium-egg-12pcs-pack-box",
       "sku": "slhBJzsM",
-      "category_id": "31",
+      "category_id": "54",
       "category": "Eggs & Dairy",
       "unit": "Piece",
       "volume": "12",
@@ -207641,8 +207655,8 @@
           "date": "2026-12-15",
           "price": 200.0,
           "offer": 145.0,
-          "group": 135.0,
-          "stock": 2201.0
+          "group": 119.0,
+          "stock": 2193.0
         }
       ]
     },
@@ -213480,7 +213494,7 @@
           "price": 695.0,
           "offer": 580.0,
           "group": null,
-          "stock": 90.0
+          "stock": 86.0
         }
       ]
     },
@@ -215862,7 +215876,7 @@
       "name": "Over The Door 19-Hook Hanger",
       "slug": "over-the-door-19-hook-hanger",
       "sku": "dhpNLLVR",
-      "category_id": "49",
+      "category_id": "54",
       "category": "House Essentials",
       "unit": "Piece",
       "volume": "1",
@@ -216195,7 +216209,7 @@
           "date": "2026-12-15",
           "price": 599.0,
           "offer": 550.0,
-          "group": 289.0,
+          "group": 299.0,
           "stock": 0.0
         }
       ]
@@ -217920,8 +217934,8 @@
       "name": "AP Lunch Box - 3 Layer",
       "slug": "ap-lunch-box-3-layer",
       "sku": "6qv6qMp2",
-      "category_id": "49",
-      "category": "House Essentials",
+      "category_id": "54",
+      "category": "Year End Mega Sale",
       "unit": "Piece",
       "volume": "1",
       "image": "https://sharedealnow.com/storage/2317/17_AP_Lunch_Box_-_3_Layer.jpg",
@@ -219292,8 +219306,8 @@
       "name": "Autamatic Yogurt Maker 1.7L",
       "slug": "autamatic-yogurt-maker-17l",
       "sku": "594XxFDu",
-      "category_id": "49",
-      "category": "House Essentials",
+      "category_id": "54",
+      "category": "Year End Mega Sale",
       "unit": "Piece",
       "volume": "1",
       "image": "https://sharedealnow.com/storage/2320/21_Autamatic_Yogurt_Maker_1.7L.jpg",
@@ -222783,7 +222797,7 @@
           "price": 360.0,
           "offer": 340.0,
           "group": 240.0,
-          "stock": 20.0
+          "stock": 19.0
         }
       ]
     },
@@ -223079,8 +223093,8 @@
       "name": "Australian Apple",
       "slug": "australian-apple",
       "sku": "hIhcI73w",
-      "category_id": "46",
-      "category": "Fresh Fruits",
+      "category_id": "54",
+      "category": "Year End Mega Sale",
       "unit": "KG",
       "volume": "1",
       "image": "https://sharedealnow.com/storage/1855/Glossy-Red-Apple-on-White.jpg",
@@ -225872,7 +225886,7 @@
       "name": "Malta",
       "slug": "malta",
       "sku": "I1Y1Al0t",
-      "category_id": "46",
+      "category_id": "54",
       "category": "Fresh Fruits",
       "unit": "KG",
       "volume": "1",
@@ -226163,7 +226177,7 @@
           "date": "2026-12-15",
           "price": 360.0,
           "offer": 350.0,
-          "group": null,
+          "group": 280.0,
           "stock": 20.0
         }
       ]
@@ -238465,7 +238479,7 @@
       "name": "PHILIPS HD4994 2000W Induction Cooktop Push Button",
       "slug": "philips-hd4994-2000w-induction-cooktop-push-button",
       "sku": "IguLvJrB",
-      "category_id": "48",
+      "category_id": "54",
       "category": "Home appliances",
       "unit": "Piece",
       "volume": "1",
@@ -238707,7 +238721,7 @@
           "date": "2026-12-15",
           "price": 9100.0,
           "offer": 8840.0,
-          "group": 7140.0,
+          "group": 6999.0,
           "stock": 0.0
         }
       ]
@@ -238969,7 +238983,7 @@
       "name": "Philips HD4929 Induction Cooker with Auto-Off Function",
       "slug": "philips-hd4929-induction-cooker-with-auto-off-function",
       "sku": "Izp62J11",
-      "category_id": "48",
+      "category_id": "54",
       "category": "Home appliances",
       "unit": "Piece",
       "volume": "1",
@@ -239211,7 +239225,7 @@
           "date": "2026-12-15",
           "price": 9900.0,
           "offer": 9452.0,
-          "group": 7140.0,
+          "group": 6999.0,
           "stock": 0.0
         }
       ]
@@ -239473,8 +239487,8 @@
       "name": "Philips HL7773/01 Mixer Grinder 800W | 3 Stainless Steel Jars",
       "slug": "philips-hl777301-mixer-grinder-800w-3-stainless-steel-jars",
       "sku": "BfXWMXWV",
-      "category_id": "48",
-      "category": "Home appliances",
+      "category_id": "54",
+      "category": "Year End Mega Sale",
       "unit": "Piece",
       "volume": "1",
       "image": "https://sharedealnow.com/storage/2013/mixer-grinder-2_1000x1000.jpg",
@@ -239715,7 +239729,7 @@
           "date": "2026-12-15",
           "price": 11850.0,
           "offer": 10575.0,
-          "group": 7399.0,
+          "group": 7349.0,
           "stock": 0.0
         }
       ]
@@ -239725,7 +239739,7 @@
       "name": "Philips 4.2L Air Fryer (NA120/00)",
       "slug": "philips-42l-air-fryer-na12000",
       "sku": "K8oh8MKD",
-      "category_id": "48",
+      "category_id": "54",
       "category": "Home appliances",
       "unit": "Piece",
       "volume": "1",
@@ -239967,7 +239981,7 @@
           "date": "2026-12-15",
           "price": 13900.0,
           "offer": 12580.0,
-          "group": 7140.0,
+          "group": 6999.0,
           "stock": 0.0
         }
       ]
@@ -242483,7 +242497,7 @@
       "name": "6 Layer Square Shape Kitchen Rack",
       "slug": "6-layer-square-shape-kitchen-rack",
       "sku": "ToaV2wx8",
-      "category_id": "49",
+      "category_id": "54",
       "category": "House Essentials",
       "unit": "Piece",
       "volume": "1",
@@ -242697,7 +242711,7 @@
           "date": "2026-12-15",
           "price": 3500.0,
           "offer": 3500.0,
-          "group": 2950.0,
+          "group": 2949.0,
           "stock": 1.0
         }
       ]
@@ -245686,14 +245700,14 @@
     },
     "667": {
       "id": 667,
-      "name": "PUSTI PLUS INSTANT FULL CREAM MILK POWDER (500 GM)",
-      "slug": "pusti-plus-instant-full-cream-milk-powder-500-gm",
+      "name": "PUSTI PLUS INSTANT FULL CREAM MILK POWDER (400 GM)",
+      "slug": "pusti-plus-instant-full-cream-milk-powder-400-gm",
       "sku": "j6g6mwFw",
       "category_id": "31",
       "category": "Eggs & Dairy",
       "unit": "Piece",
       "volume": "1",
-      "image": "https://sharedealnow.com/storage/2240/Nourishing-Atta-Flour-Pouch.jpg",
+      "image": "https://sharedealnow.com/storage/3107/PUSTI-Plus-Milk-Powder-Packaging.jpg",
       "best_selling": "0",
       "history": [
         {
@@ -245852,9 +245866,9 @@
         },
         {
           "date": "2026-12-15",
-          "price": 480.0,
-          "offer": 470.0,
-          "group": null,
+          "price": 400.0,
+          "offer": 380.0,
+          "group": 349.0,
           "stock": 0.0
         }
       ]
@@ -247026,7 +247040,7 @@
       "name": "Pusti Drinking Water 500 ML ( Case ) 24 piece",
       "slug": "pusti-drinking-water-500-ml-case-24-piece",
       "sku": "Ht6vehDT",
-      "category_id": "24",
+      "category_id": "54",
       "category": "Tea, Coffee & Drinks",
       "unit": "Piece",
       "volume": "1",
@@ -247149,7 +247163,7 @@
           "date": "2026-12-15",
           "price": 480.0,
           "offer": 400.0,
-          "group": 350.0,
+          "group": 250.0,
           "stock": 0.0
         }
       ]
@@ -247159,7 +247173,7 @@
       "name": "Pusti Drinking Water 1 Ltr (Case) 12 Bottles",
       "slug": "pusti-drinking-water-1-ltr-case-12-bottles",
       "sku": "5KsHfUch",
-      "category_id": "24",
+      "category_id": "54",
       "category": "Tea, Coffee & Drinks",
       "unit": "Piece",
       "volume": "1",
@@ -247282,7 +247296,7 @@
           "date": "2026-12-15",
           "price": 360.0,
           "offer": 330.0,
-          "group": 280.0,
+          "group": 220.0,
           "stock": 0.0
         }
       ]
@@ -248550,7 +248564,7 @@
           "price": 180.0,
           "offer": 175.0,
           "group": 170.0,
-          "stock": 0.0
+          "stock": 9.0
         }
       ]
     },
@@ -251358,6 +251372,111 @@
           "offer": 500.0,
           "group": 480.0,
           "stock": 100.0
+        }
+      ]
+    },
+    "741": {
+      "id": 741,
+      "name": "DOUBLE LAYER ADJUSTABLE READING TABLE",
+      "slug": "double-layer-adjustable-reading-table",
+      "sku": "jHHbWgC2",
+      "category_id": "49",
+      "category": null,
+      "unit": "Piece",
+      "volume": "1",
+      "image": "https://sharedealnow.com/storage/3111/FOLDABLE-HEIGHT-ADJUSTABLE-READING-TABLE.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 2499.0,
+          "offer": 2400.0,
+          "group": 1649.0,
+          "stock": 0.0
+        }
+      ]
+    },
+    "740": {
+      "id": 740,
+      "name": "NESCAFE GOLD Blend 95gm",
+      "slug": "nescafe-gold-blend-95gm",
+      "sku": "OrLg2Uje",
+      "category_id": "24",
+      "category": null,
+      "unit": "Piece",
+      "volume": "1",
+      "image": "https://sharedealnow.com/storage/3110/WhatsApp-Image-2026-12-15-at-6.35.50-PM.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 1250.0,
+          "offer": 1200.0,
+          "group": 949.0,
+          "stock": 0.0
+        }
+      ]
+    },
+    "739": {
+      "id": 739,
+      "name": "PUSTI Lentil (Moshur Daal) 1 kg",
+      "slug": "pusti-lentil-moshur-daal-1-kg",
+      "sku": "lY525C4w",
+      "category_id": "39",
+      "category": null,
+      "unit": "KG",
+      "volume": "1",
+      "image": "https://sharedealnow.com/storage/3109/WhatsApp-Image-2026-12-15-at-6.31.32-PM.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 130.0,
+          "offer": 125.0,
+          "group": 115.0,
+          "stock": 0.0
+        }
+      ]
+    },
+    "738": {
+      "id": 738,
+      "name": "Pusti Mustard Oil 1Ltr.",
+      "slug": "pusti-mustard-oil-1ltr",
+      "sku": "t70p0UiV",
+      "category_id": "37",
+      "category": null,
+      "unit": "Piece",
+      "volume": "1",
+      "image": "https://sharedealnow.com/storage/3108/Golden-Pushti-Soybean-Oil-Bottle.jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 370.0,
+          "offer": 365.0,
+          "group": 329.0,
+          "stock": 0.0
+        }
+      ]
+    },
+    "737": {
+      "id": 737,
+      "name": "Peyaj (2KG) + Potato (3KG) Combo",
+      "slug": "peyaj-2kg-potato-3kg-combo",
+      "sku": "hZbMAXXD",
+      "category_id": "54",
+      "category": "Year End Mega Sale",
+      "unit": "Piece",
+      "volume": "1",
+      "image": "https://sharedealnow.com/storage/3100/peyaj-alu-combo-.....jpg",
+      "best_selling": "0",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 255.0,
+          "offer": 149.0,
+          "group": null,
+          "stock": 563.0
         }
       ]
     }
