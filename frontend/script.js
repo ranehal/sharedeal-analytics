@@ -36,9 +36,7 @@
       for (var i2 = hist.length - 2; i2 >= 0; i2--) { if (hist[i2].date < (p.cur ? p.cur.date : today)) { p.prev = hist[i2]; break; } }
       var effs = hist.map(todayEff).filter(function (v) { return v != null; });
       p.low = effs.length ? Math.min.apply(null, effs) : null;
-      p.high = hist.map(function (h) { return h.price; }).filter(function (v) { return v != null; }).length
-        ? Math.max.apply(null, hist.map(function (h) { return h.price; }).filter(function (v) { return v != null; }))
-        : null;
+      p.high = effs.length ? Math.max.apply(null, effs) : null; // same price as p.low: what you really paid
       p.eff = p.cur ? todayEff(p.cur) : null;
       p.prevEff = p.prev ? todayEff(p.prev) : null;
       p.chg = (p.eff != null && p.prevEff != null) ? p.eff - p.prevEff : null;
@@ -84,8 +82,8 @@
     var copy = list.slice();
     copy.sort(function (a, b) {
       if (s === 'price') return (a.eff == null ? Infinity : a.eff) - (b.eff == null ? Infinity : b.eff);
-      if (s === 'drop') return (b.chg == null ? 0 : b.chg) - (a.chg == null ? 0 : a.chg);
-      if (s === 'rise') return (a.chg == null ? 0 : a.chg) - (b.chg == null ? 0 : b.chg);
+      if (s === 'drop') return (a.chg == null ? 0 : a.chg) - (b.chg == null ? 0 : b.chg);
+      if (s === 'rise') return (b.chg == null ? 0 : b.chg) - (a.chg == null ? 0 : a.chg);
       if (s === 'sale') return (b.disc || 0) - (a.disc || 0);
       return a.name.localeCompare(b.name, 'en');
     });
@@ -228,8 +226,8 @@
     }
     var labels = hist.map(function (h) { return h.date; });
     var datasets = [
-      { label: 'Regular', data: hist.map(function (h) { return h.price; }), borderColor: '#7aa2f7', backgroundColor: 'rgba(122,162,247,0.08)', pointRadius: 3, borderWidth: 1.6, spanGaps: true },
-      { label: 'Offer', data: hist.map(function (h) { return h.offer; }), borderColor: '#7fbf3a', backgroundColor: 'rgba(127,191,58,0.16)', pointRadius: 3, borderWidth: 2, fill: true, spanGaps: true },
+      { label: 'Regular', data: hist.map(function (h) { return h.price; }), borderColor: '#7aa2f7', backgroundColor: 'rgba(122,162,247,0.08)', pointRadius: 3, borderWidth: 1.6, spanGaps: true, stepped: true },
+      { label: 'Offer', data: hist.map(function (h) { return h.offer; }), borderColor: '#7fbf3a', backgroundColor: 'rgba(127,191,58,0.16)', pointRadius: 3, borderWidth: 2, fill: true, spanGaps: true, stepped: true },
       { label: 'Group', data: hist.map(function (h) { return h.group; }), borderColor: '#e2c07c', borderDash: [5, 3], pointRadius: 3, borderWidth: 1.6, fill: false, spanGaps: true }
     ];
     if (chart) chart.destroy();
