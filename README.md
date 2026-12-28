@@ -4,23 +4,33 @@ Deals & offer price tracker, catalog history recorder, and static analytics dash
 
 ---
 
-## 🌐 Dashboard & Live Preview
+<!-- launch -->
+## 🎬 Launch film
 
-👉 **Live Dashboard**: [https://ranehal.github.io/sharedeal-analytics/](https://ranehal.github.io/sharedeal-analytics/)
+<p align="center">
+  <a href=".github/media/launch.mp4"><img src=".github/media/launch.gif" width="100%" alt="ShareDeal Tracker launch film, silent preview. Select it to open the full film with sound."></a>
+</p>
 
-![Dashboard Preview](screenshots/dashboard.png)
+<p align="center">
+  <b><a href="https://ranehal.github.io/sharedeal-analytics/">Open the live dashboard</a></b> ·
+  <a href=".github/media/launch.mp4">Watch the full film with sound</a> (1080p, 21 s) ·
+  <a href=".github/media/SPEC.md">Read the film spec</a>
+</p>
 
----
+Every scene is a coupon. Every cut is that coupon being torn along its perforation.
 
-## 📈 Price History & Historical Analytics
+## 🌐 The dashboard
 
-![Price History & Charts](screenshots/price_history.png)
+<table>
+  <tr>
+    <td width="76%"><a href="https://ranehal.github.io/sharedeal-analytics/"><img src=".github/media/launch-desktop.jpg" alt="ShareDeal Tracker on a desktop screen"></a></td>
+    <td width="24%"><a href="https://ranehal.github.io/sharedeal-analytics/"><img src=".github/media/launch-phone.jpg" alt="ShareDeal Tracker on a phone"></a></td>
+  </tr>
+</table>
 
----
+Perforated coupons in mint, yellow and green. It adapts to desktop, tablet and phone.
 
-## 🔍 Features & Interactive Exploration
-
-![Features & Category View](screenshots/features.png)
+In the data behind the film (30 July 2026 to 27 December 2026): **489** products, **62** with a price that moved, **16** at a real low. A price counts as a low only if it has been at least 3% and ৳1 higher before.
 
 ---
 
