@@ -71,7 +71,10 @@
     renderGrid();
   }
 
+  document.addEventListener('godkit:pictures', function () { if (all.length) renderGrid(); });
+
   function matches(p) {
+    if (window.GodKit && GodKit.hidden(p.image)) return false;
     if (state.search && p.name.toLowerCase().indexOf(state.search) < 0 && (p.sku || '').toLowerCase().indexOf(state.search) < 0) return false;
     if (state.cat !== 'all' && String(p.category_id) !== String(state.cat)) return false;
     return true;
@@ -96,8 +99,10 @@
     });
   }
 
+  var viewIds = [];
   function renderGrid() {
     var rows = sortRows(all.filter(matches));
+    viewIds = rows.map(function (p) { return p.id; }); // the arrows in the graph follow this order
     var grid = document.getElementById('grid');
     var html = rows.map(function (p, i) {
       var onSale = p.cur && p.cur.offer != null && p.cur.offer < p.cur.price;
@@ -115,7 +120,7 @@
         chg = '<span class="flat">—</span>';
       }
       var img = p.image
-        ? '<img src="' + p.image + '" loading="lazy" alt="" onerror="this.parentElement.classList.add(\'noimg\');this.style.display=\'none\'"/>'
+        ? '<img src="' + (window.GodKit ? GodKit.small(p.image) : p.image) + '" data-full="' + p.image + '" loading="lazy" alt="" onerror="this.parentElement.classList.add(\'noimg\');this.style.display=\'none\'"/>'
         : '<div class="ph">' + escapeHtml((p.name || '?').charAt(0)) + '</div>';
       return '<div class="card' + (onSale ? ' on-sale' : '') + '" data-id="' + p.id + '">'
         + '<div class="c-img">' + img + '</div>'
@@ -187,6 +192,7 @@
   }
 
   function openDetail(id) {
+    if (window.GodKit) return GodKit.open(id, viewIds);
     var p = all.find(function (x) { return String(x.id) === String(id); });
     if (!p) return;
     document.getElementById('d-name').textContent = p.name;
